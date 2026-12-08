@@ -1,0 +1,69 @@
+.pub-list {
+  list-style: none;
+  padding: 0;
+}
+
+.paper {
+  scroll-margin-top: 1.25rem;
+}
+
+.paper-title {
+  margin: 0 0 0.15rem;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.paper-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 0.85rem;
+}
+
+.paper-links a + a {
+  margin-left: 0;
+}
+
+.summary-button {
+  display: inline-block;
+  padding: 0 0.6rem;
+  border: 1px solid var(--rule);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.summary-button:hover,
+.summary-button:focus-visible {
+  border-color: var(--link);
+}
+
+.back-link {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+}
+
+.paper-summary {
+  max-width: 700px;
+}
+
+.paper-summary h1 {
+  margin-bottom: 0.65rem;
+}
+
+.paper-summary h2 {
+  margin: 2rem 0 0.65rem;
+}
+
+.nav a[aria-current="location"] {
+  color: var(--text);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}
+
+.related-research {
+  margin: 1.5rem 0 0;
+  color: var(--muted);
+  font-size: 0.875rem;
+}
